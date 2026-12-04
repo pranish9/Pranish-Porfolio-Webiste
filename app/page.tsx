@@ -92,7 +92,7 @@ export default function Home() {
           ]
         }}
         navCta={{ label: 'Start a project', href: '#contact' }}
-        navStatus={{ label: 'Taking projects', detail: '[Month 2027]' }}
+        navStatus={{ label: 'Taking projects', detail: 'January 2027' }}
         name={{ first: 'Pranish', last: 'Tuladhar' }}
         intro={{
           roles: ['Pranish Raj Tuladhar', 'UI/UX Designer', 'DevOps Engineer', 'Full-stack Engineer', 'Freelance'],

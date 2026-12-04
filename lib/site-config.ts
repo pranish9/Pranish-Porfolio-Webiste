@@ -235,10 +235,8 @@ export const site = {
     { label: 'UI/UX CV', href: '/pranish-tuladhar-cv-uiux.pdf' }
   ],
 
-  testimonial: {
-    quote: '[A real quote from a client, in their own words, about working with you.]',
-    author: '[Client name], [Role, Company]'
-  },
+  // Hidden while null. Add a real client's words: { quote: '...', author: 'Name, Role, Company' }
+  testimonial: null as { quote: string; author: string } | null,
 
   faqs: [
     {
@@ -247,11 +245,11 @@ export const site = {
     },
     {
       q: 'How long does it take?',
-      a: 'Most business websites take [3 to 5] weeks from approved quote to launch. Web apps take longer; you get a firm date with your quote.'
+      a: 'Most business websites take 3 to 5 weeks from approved quote to launch. Web apps take longer; you get a firm date with your quote.'
     },
     {
       q: 'Do you work with clients in other countries?',
-      a: 'Yes. Everything runs online: calls, a shared progress board and a private preview link. Payments are accepted by [your payment methods].'
+      a: 'Yes. Everything runs online: calls, a shared progress board and a private preview link. You can pay by Payoneer or international bank transfer; clients in Nepal can also use eSewa, Khalti or a local bank transfer.'
     },
     {
       q: 'What do I need to prepare?',

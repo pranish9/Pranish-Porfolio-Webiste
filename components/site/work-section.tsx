@@ -107,12 +107,14 @@ export function WorkSection() {
           ))}
         </div>
 
-        <figure className='flex flex-col gap-5 border-t border-(--prt-line) pt-12'>
-          <blockquote className='prt-display max-w-[24ch] text-[clamp(28px,3.4vw,48px)] leading-[1.05]'>
-            “{site.testimonial.quote}”
-          </blockquote>
-          <figcaption className='text-[15px] font-semibold text-(--prt-muted)'>{site.testimonial.author}</figcaption>
-        </figure>
+        {site.testimonial && (
+          <figure className='flex flex-col gap-5 border-t border-(--prt-line) pt-12'>
+            <blockquote className='prt-display max-w-[24ch] text-[clamp(28px,3.4vw,48px)] leading-[1.05]'>
+              “{site.testimonial.quote}”
+            </blockquote>
+            <figcaption className='text-[15px] font-semibold text-(--prt-muted)'>{site.testimonial.author}</figcaption>
+          </figure>
+        )}
       </div>
     </section>
   )

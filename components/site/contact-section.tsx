@@ -7,7 +7,7 @@ import { site, whatsappLink } from '@/lib/site-config'
 const SERVICES = ['Website', 'Web app', 'UI/UX design', 'Brand identity', 'Full-stack build', 'DevOps', 'Not sure yet']
 // NPR ranges follow local project prices, not a straight conversion of the USD ones
 const BUDGETS = {
-  NPR: ['Under Rs 50,000', 'Rs 50,000 to 1.5 lakh', 'Rs 1.5 to 4 lakh', 'Rs 4 lakh+', 'Let’s discuss'],
+  NPR: ['Under Rs 20,000', 'Rs 20,000 to 50,000', 'Rs 50,000 to 1.5 lakh', 'Rs 1.5 to 4 lakh', 'Rs 4 lakh+', 'Let’s discuss'],
   USD: ['Under $1k', '$1k to $3k', '$3k to $8k', '$8k+', 'Let’s discuss']
 }
 type Currency = keyof typeof BUDGETS
