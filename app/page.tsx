@@ -26,6 +26,11 @@ import { site, whatsappLink } from '@/lib/site-config'
 const NAME_FIT_CSS = `
 .prt-hero .ea-name-first.text-ea-accent,
 .prt-hero .ea-ink-first { color: var(--color-ea-ink); }
+/* The complementary orange marks the actions: the contact button's disc, the availability dot and the intro rule */
+.prt-hero .ea-cta-mark { background: var(--prt-warm); color: var(--color-ea-ink); }
+.prt-hero .ea-nav-status-dot,
+.prt-hero .ea-nav-status-dot::after,
+.prt-hero .ea-intro-rule { background: var(--prt-warm); }
 .prt-hero .ea-book,
 .prt-hero .ea-pad,
 .prt-hero .ea-figure::after { display: none !important; }

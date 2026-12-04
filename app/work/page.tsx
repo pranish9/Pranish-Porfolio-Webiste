@@ -25,7 +25,7 @@ export default function WorkPage() {
         </a>
         <a
           href='/#contact'
-          className='rounded-full bg-(--prt-ink) px-5 py-2.5 text-[14px] font-semibold text-(--prt-page) transition-transform hover:-translate-y-0.5'
+          className='rounded-full bg-(--prt-warm) px-5 py-2.5 text-[14px] font-semibold text-(--prt-ink) transition-transform hover:-translate-y-0.5'
         >
           Start a project
         </a>

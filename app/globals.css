@@ -1,5 +1,11 @@
 @import 'tailwindcss';
 
+/* Blue (#1f47c0) is the trust colour; this warm orange, its complement, is kept for actions: buttons and highlights */
+:root {
+  --prt-warm: #f5893d;
+  --prt-warm-hover: #ea7628;
+}
+
 html {
   scroll-behavior: smooth;
 }

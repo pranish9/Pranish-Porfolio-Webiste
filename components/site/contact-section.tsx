@@ -233,7 +233,7 @@ export function ContactSection() {
                 {canWhatsapp && (
                   <button
                     type='submit'
-                    className='inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-page) transition-transform hover:-translate-y-0.5'
+                    className='inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-warm) px-6 text-[16px] font-bold text-(--prt-ink) transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-(--prt-warm-hover)'
                   >
                     <MessageCircle aria-hidden className='size-5' />
                     Send on WhatsApp
@@ -245,7 +245,7 @@ export function ContactSection() {
                   className={
                     canWhatsapp
                       ? 'inline-flex min-h-13 items-center gap-2 rounded-full border border-(--prt-ink) px-6 text-[16px] font-semibold'
-                      : 'inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-page) transition-transform hover:-translate-y-0.5'
+                      : 'inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-warm) px-6 text-[16px] font-bold text-(--prt-ink) transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-(--prt-warm-hover)'
                   }
                 >
                   <Mail aria-hidden className='size-5' />
