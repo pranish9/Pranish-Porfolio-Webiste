@@ -92,6 +92,7 @@ export default function Home() {
           ]
         }}
         navCta={{ label: 'Start a project', href: '#contact' }}
+        navDownloads={site.cvs}
         navStatus={{ label: 'Taking projects', detail: 'January 2027' }}
         name={{ first: 'Pranish', last: 'Tuladhar' }}
         intro={{

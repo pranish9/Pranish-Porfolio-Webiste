@@ -17,7 +17,7 @@ import { createContext, Fragment, useCallback, useContext, useEffect, useId, use
 import type { PointerEvent as ReactPointerEvent, SVGProps } from 'react'
 import { animate, AnimatePresence, domAnimation, LazyMotion, m, useMotionTemplate, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react'
 import type { MotionStyle, Transition } from 'motion/react'
-import { ArrowRightIcon, ArrowUpRightIcon } from 'lucide-react'
+import { ArrowRightIcon, ArrowUpRightIcon, DownloadIcon } from 'lucide-react'
 
 // Joins the truthy class names; the block's classes are passed through untouched
 const cn = (...classes: Array< string | false | null | undefined >) => classes.filter(Boolean).join(' ')
@@ -127,6 +127,8 @@ export interface EliasProps {
   navLinks?: { left: EliasNavItem[]; right: EliasNavItem[] }
   /** The navbar's call-to-action button. Default: not shown */
   navCta?: { label: string; href: string }
+  /** Files offered in a small download menu beside the call-to-action (e.g. CVs). Default: not shown */
+  navDownloads?: { label: string; href: string }[]
   /** The status note at the navbar's left edge (label and detail). Default: empty */
   navStatus?: { label: string; detail: string }
   /** The two giant name lines: the first in the accent colour, the second in ink. Default: empty */
@@ -191,6 +193,7 @@ interface EliasContextValue {
   BRAND: { name: string; href: string }
   NAV_LINKS: { left: EliasNavItem[]; right: EliasNavItem[] }
   NAV_CTA: { label: string; href: string } | undefined
+  NAV_DOWNLOADS: { label: string; href: string }[]
   NAV_STATUS: { label: string; detail: string }
   NAME: { first: string; last: string }
   INTRO: { roles: string[]; headline: string[]; description: string }
@@ -846,7 +849,7 @@ const NavLink = ({ label, href, active = false, step }: NavLinkProps) => {
 
 const HeroNavbar = () => {
   // Hooks
-  const { BRAND, MOTION, NAV_CTA, NAV_LINKS, NAV_STATUS } = useElias()
+  const { BRAND, MOTION, NAV_CTA, NAV_DOWNLOADS, NAV_LINKS, NAV_STATUS } = useElias()
   const reduceMotion = useReduce()
   const started = useIntroStarted()
 
@@ -902,6 +905,25 @@ const HeroNavbar = () => {
           animate={started ? { opacity: 1, transform: 'translateY(0px)' } : undefined}
           transition={reveal(reduceMotion, MOTION.delays.nav + 0.15 + right.length * 0.08, 0.8)}
         >
+          {NAV_DOWNLOADS.length > 0 && (
+            // Native <details> gives a keyboard-operable menu with no script
+            <details className='ea-nav-dl'>
+              <summary className='ea-nav-dl-toggle'>
+                <span className='ea-nav-dl-label'>CV</span>
+                <DownloadIcon aria-hidden className='size-3.5' strokeWidth={2.25} />
+              </summary>
+              <ul className='ea-nav-dl-menu'>
+                {NAV_DOWNLOADS.map(file => (
+                  <li key={file.href}>
+                    <a href={file.href} download>
+                      <DownloadIcon aria-hidden className='size-4' strokeWidth={2} />
+                      {file.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
           {NAV_CTA && <InkButton label={NAV_CTA.label} href={NAV_CTA.href} icon='up-right' />}
         </m.div>
       </nav>
@@ -1917,6 +1939,9 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
  * which spaces its four columns evenly). From 1024px it becomes a single row.
  */
 .ea-nav {
+  /* Its own layer, so the CV menu opens above the giant name */
+  position: relative;
+  z-index: 10;
   container-type: inline-size;
   display: grid;
   grid-template-columns: repeat(4, auto);
@@ -1936,6 +1961,93 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   grid-row: 1;
   grid-column: 1 / -1;
   justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* The CV download menu beside the contact button */
+.ea-nav-dl {
+  position: relative;
+}
+
+.ea-nav-dl-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding-inline: 16px;
+  border: 1px solid rgb(23 20 18 / 0.4);
+  border-radius: 999px;
+  color: var(--color-ea-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  list-style: none;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.ea-nav-dl-toggle::-webkit-details-marker {
+  display: none;
+}
+
+/* On phones the pill is its icon alone so it clears the centred logo; "CV" stays for screen readers */
+@media (max-width: 639px) {
+  .ea-nav-dl-toggle {
+    width: 44px;
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .ea-nav-dl-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+.ea-nav-dl-toggle:hover,
+.ea-nav-dl[open] .ea-nav-dl-toggle {
+  border-color: var(--color-ea-ink);
+}
+
+.ea-nav-dl-toggle:focus-visible {
+  outline: 2px solid var(--color-ea-accent);
+  outline-offset: 2px;
+}
+
+.ea-nav-dl-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 40;
+  min-width: 190px;
+  padding: 6px;
+  border: 1px solid rgb(23 20 18 / 0.15);
+  border-radius: 14px;
+  background: var(--color-ea-page);
+  box-shadow: 0 12px 32px rgb(23 20 18 / 0.14);
+}
+
+.ea-nav-dl-menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 10px;
+  color: var(--color-ea-ink);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ea-nav-dl-menu a:hover,
+.ea-nav-dl-menu a:focus-visible {
+  background: var(--color-ea-paper);
 }
 
 .ea-nav-left,
@@ -1950,10 +2062,10 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 }
 
 /**
- * Below 1024px (phones and tablets) the contact button is its arrow disc alone; its label stays for screen
- * readers. On a desktop it shows the label beside the disc.
+ * Below 1440px the contact button is its arrow disc alone (it shares the row with the CV menu); its label stays
+ * for screen readers. On a wide desktop it shows the label beside the disc.
  */
-@media (max-width: 1023px) {
+@media (max-width: 1439px) {
   .ea-nav-cta .ea-cta {
     gap: 0;
     padding: 4px;
@@ -3280,6 +3392,7 @@ const Elias = ({
   brand = { name: '', href: '#' },
   navLinks = { left: [], right: [] },
   navCta,
+  navDownloads = [],
   navStatus = { label: '', detail: '' },
   name = { first: '', last: '' },
   intro = { roles: [], headline: [], description: '' },
@@ -3297,6 +3410,7 @@ const Elias = ({
     BRAND: brand,
     NAV_LINKS: navLinks,
     NAV_CTA: navCta,
+    NAV_DOWNLOADS: navDownloads,
     NAV_STATUS: navStatus,
     NAME: name,
     INTRO: intro,
