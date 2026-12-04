@@ -43,7 +43,8 @@ One person who both designs and builds: user research and Figma prototypes on on
 
 ## Evidence on Hand
 
-- Projects with public repos on GitHub: Kathmandu Repairing Center website (confirmed real client, may be shown), PatronNP, AI Resume Analyser, TiffinSathi, Care Sathi (IoT). Live sites: KRC (krc-website1.vercel.app), Bosai Mitra (bosai-mitra-website.vercel.app). UI/UX case studies with Figma files: Bhatbhateni loyalty app, MakeLocalTrip. The Pranita Tuladhar portfolio was removed from the site at Pranish's request.
+- Kathmandu Repairing Center website: confirmed real client, may be shown; link the live site only, never its code (Pranish's decision, Dec 2026).
+- Projects with public repos on GitHub: PatronNP, AI Resume Analyser, TiffinSathi, Care Sathi (IoT). Live sites: KRC (krc-website1.vercel.app), Bosai Mitra (bosai-mitra-website.vercel.app). UI/UX case studies with Figma files: Bhatbhateni loyalty app, MakeLocalTrip. The Pranita Tuladhar portfolio was removed from the site at Pranish's request.
 - Awards: 1st place, Pixel Purse, UI/UX Design Explore 2024 (Herald College); runner-up, IS Hackathon 2024 (KUSOM).
 - Numbers: 30+ UI/UX workshops taught, 200+ students trained, 2 of 3 hackathons won.
 - CVs: `public/pranish-tuladhar-cv-developer.pdf` and `public/pranish-tuladhar-cv-uiux.pdf` (do not yet list the J-NEX and Mindrisers roles; contain phone number and address).

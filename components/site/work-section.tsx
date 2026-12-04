@@ -60,6 +60,12 @@ export function ProjectCard({ project }: { project: Project }) {
           Watch the demo video
         </a>
       )}
+      {project.live && (
+        <a href={project.live} target='_blank' rel='noreferrer' className='relative z-10 inline-flex w-fit items-center gap-2 text-[15px] font-semibold underline decoration-2 underline-offset-4'>
+          Visit the live site
+          <ArrowUpRight aria-hidden className='size-4' />
+        </a>
+      )}
       {project.live && project.repo && (
         <a href={project.repo} target='_blank' rel='noreferrer' className='relative z-10 inline-flex w-fit items-center gap-2 text-[15px] font-semibold underline decoration-2 underline-offset-4'>
           Code on GitHub

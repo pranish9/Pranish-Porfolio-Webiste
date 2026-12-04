@@ -61,7 +61,6 @@ export const site = {
       type: 'Website',
       result: 'A 27-page site for a Lalitpur repair company: services, products, technician profiles and online booking.',
       tech: ['React', 'Vite', 'Tailwind CSS'],
-      repo: 'https://github.com/pranish9/KRC-website',
       live: 'https://krc-website1.vercel.app',
       image: '/krc-mockup.webp',
       cover: '#f8dccb'
