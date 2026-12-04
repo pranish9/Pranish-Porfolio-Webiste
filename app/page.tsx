@@ -21,9 +21,26 @@ const NAME_FIT_CSS = `
 .prt-hero .ea-name-first { font-size: 22cqw; }
 .prt-hero .ea-name-last { font-size: 18cqw; }
 
+/*
+ * Desktop composition without a portrait (the design leaves a gap for one in the middle): PRANISH ends before
+ * the service card instead of running under it, TULADHAR starts clear of the intro column, and the promise
+ * letter moves left into the space the portrait would take, so the two sides carry equal weight.
+ * Revisit these if a portrait is added.
+ */
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
-  .prt-hero .ea-name-first { font-size: calc(250 * var(--ea-u)); }
-  .prt-hero .ea-name-last { font-size: calc(185 * var(--ea-u)); }
+  .prt-hero .ea-name-first { font-size: calc(196 * var(--ea-u)); }
+  .prt-hero .ea-name-last { font-size: calc(172 * var(--ea-u)); }
+  /*
+   * Line positions follow the smaller name (Inter's caps are 0.727em: PRANISH 142 units, TULADHAR 125). The
+   * service card is shortened to 170 units so it and its caption end above TULADHAR.
+   */
+  .prt-hero .ea-canvas {
+    --ea-last-top: calc(var(--ea-top) + 214 * var(--ea-u));
+    --ea-last-base: calc(var(--ea-top) + 339 * var(--ea-u));
+  }
+  .prt-hero .ea-book-frame { height: calc(170 * var(--ea-u)); }
+  .prt-hero .ea-pad { left: calc(330 * var(--ea-u)); width: calc(100% - 330 * var(--ea-u)); }
+  .prt-hero .ea-pad-inner { max-width: calc(640 * var(--ea-u)); margin-inline: auto; padding-left: calc(18 * var(--ea-u)); }
 }
 `
 
