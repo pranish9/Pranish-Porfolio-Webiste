@@ -12,8 +12,8 @@ export const site = {
   whatsapp: '9779861882575',
 
   replyTime: '24 hours',
-  supportPeriod: '[30 days]',
-  quoteTime: '[2 days]',
+  supportPeriod: '30 days',
+  quoteTime: '2 days',
 
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/pranish-tuladhar' },

@@ -32,8 +32,8 @@ One person who both designs and builds: user research and Figma prototypes on on
 - Routes: `/` (studio homepage: hero, services, recent work, process, comparison, FAQ, contact) and `/work` (portfolio, experience, stats, skills, CV downloads).
 - Stack: Next.js 15 App Router, React 19, Tailwind CSS 4, `motion`, `lucide-react`. All business content lives in `lib/site-config.ts`; components read from it.
 - Starting prices (confirmed by Pranish, Dec 2026): websites from Rs 15,000 / $400, UI/UX and brand from Rs 20,000 / $300, full-stack from Rs 80,000 / $1,200. DevOps from Rs 20,000 / $300 is Claude's suggestion, not yet confirmed. NPR budget ranges in the contact form are estimates.
-- Reply time: 24 hours (confirmed by Pranish, Dec 2026).
-- Undecided: support period and quote turnaround (still bracketed placeholders), the hero availability date (`[Month 2027]`), and a portrait photo for the hero.
+- Reply time 24 hours, fixed quote within 2 days, 30 days of support after launch (confirmed by Pranish, Dec 2026).
+- Undecided: the hero availability date (`[Month 2027]`), and a portrait photo for the hero.
 
 ## Brand Commitments
 
