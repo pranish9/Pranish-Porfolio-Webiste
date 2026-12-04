@@ -17,7 +17,7 @@ export function FaqSection() {
                 {faq.q}
                 <span
                   aria-hidden
-                  className='prt-faq-icon grid size-9 shrink-0 place-items-center rounded-full bg-(--prt-paper) group-open:bg-(--prt-accent)'
+                  className='prt-faq-icon grid size-9 shrink-0 place-items-center rounded-full bg-(--prt-paper) group-open:bg-(--prt-accent) group-open:text-(--prt-page)'
                 >
                   <Plus className='size-4' strokeWidth={2.5} />
                 </span>

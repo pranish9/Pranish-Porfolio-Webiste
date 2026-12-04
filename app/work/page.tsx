@@ -93,7 +93,7 @@ export default function WorkPage() {
                     href={cv.href}
                     download
                     className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-[15px] font-semibold transition-transform hover:-translate-y-0.5 ${
-                      index === 0 ? 'bg-(--prt-accent) text-(--prt-ink)' : 'border border-(--prt-ink) text-(--prt-ink)'
+                      index === 0 ? 'bg-(--prt-accent) text-(--prt-page)' : 'border border-(--prt-ink) text-(--prt-ink)'
                     }`}
                   >
                     <Download aria-hidden className='size-4' />
