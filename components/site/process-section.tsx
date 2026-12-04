@@ -21,7 +21,7 @@ const STEPS = [
 
 export function ProcessSection() {
   return (
-    <section id='process' aria-labelledby='process-title' className='bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
+    <section id='process' aria-labelledby='process-title' className='py-24 lg:py-32'>
       <div className='prt-wrap flex flex-col gap-16'>
         <h2 id='process-title' className='prt-display max-w-[16ch] text-[clamp(40px,5vw,72px)]'>
           From first message to launch in four steps.
@@ -29,15 +29,15 @@ export function ProcessSection() {
 
         <ol className='grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10'>
           {STEPS.map((step, index) => (
-            <li key={step.title} className='flex flex-col gap-4 border-t border-white/20 pt-6'>
-              <span aria-hidden className='prt-display text-[56px] text-(--prt-accent-on-dark)'>
+            <li key={step.title} className='flex flex-col gap-4 border-t border-(--prt-line) pt-6'>
+              <span aria-hidden className='prt-display text-[56px] text-(--prt-accent)'>
                 {index + 1}
               </span>
               <h3 className='text-[20px] font-semibold'>
                 <span className='sr-only'>Step {index + 1}: </span>
                 {step.title}
               </h3>
-              <p className='text-[15px] leading-relaxed text-[#c9cfdb]'>{step.text}</p>
+              <p className='text-[15px] leading-relaxed text-(--prt-muted)'>{step.text}</p>
             </li>
           ))}
         </ol>

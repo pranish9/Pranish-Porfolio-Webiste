@@ -85,13 +85,13 @@ export function ContactSection() {
     'w-full rounded-lg border border-[#7f899b] bg-white px-4 text-[16px] text-(--prt-ink) placeholder:text-[#5f697b]'
 
   return (
-    <section id='contact' aria-labelledby='contact-title' className='bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
+    <section id='contact' aria-labelledby='contact-title' className='bg-(--prt-paper) py-24 lg:py-32'>
       <div className='prt-wrap grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:gap-20'>
         <div className='flex flex-col gap-6'>
           <h2 id='contact-title' className='prt-display text-[clamp(44px,6vw,88px)]'>
             Tell me about your project.
           </h2>
-          <p className='max-w-[36ch] text-[17px] leading-relaxed text-[#c9cfdb]'>
+          <p className='max-w-[36ch] text-[17px] leading-relaxed text-(--prt-muted)'>
             Answer a few quick questions. I reply within {site.replyTime} with next steps and a time for your free call.
           </p>
           <div className='flex flex-col gap-3 pt-2 text-[16px] font-semibold'>
@@ -108,7 +108,7 @@ export function ContactSection() {
           </div>
         </div>
 
-        <div className='rounded-2xl bg-(--prt-page) p-6 text-(--prt-ink) sm:p-10'>
+        <div className='rounded-2xl border border-(--prt-line) bg-white p-6 text-(--prt-ink) sm:p-10'>
           {sentVia ? (
             <div role='status' className='flex flex-col items-start gap-4 py-6'>
               <h3 className='prt-display text-[36px]'>Almost done</h3>

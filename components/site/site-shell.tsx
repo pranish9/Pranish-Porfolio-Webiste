@@ -11,8 +11,6 @@ const SITE_CSS = `
   --prt-ink: #0f1b3d;
   --prt-muted: #4f5a6e;
   --prt-accent: #1f47c0;
-  /* The accent on the navy bands (process, footer), where the deep blue would disappear */
-  --prt-accent-on-dark: #8ea8f5;
   --prt-line: rgb(15 27 61 / 0.14);
   background: var(--prt-page);
   color: var(--prt-ink);

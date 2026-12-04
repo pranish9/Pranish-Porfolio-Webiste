@@ -5,13 +5,13 @@ export function SiteFooter() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className='overflow-hidden bg-(--prt-ink) pb-10 text-[#c9cfdb]'>
-      <div className='prt-wrap flex flex-col gap-10 border-t border-white/15 pt-14'>
+    <footer className='overflow-hidden pb-10 text-(--prt-muted)'>
+      <div className='prt-wrap flex flex-col gap-10 border-t border-(--prt-line) pt-14'>
         {/* The hero's giant name, echoed as the page's sign-off */}
-        <p aria-hidden className='prt-display text-[clamp(52px,11vw,170px)] uppercase text-(--prt-accent-on-dark)'>
+        <p aria-hidden className='prt-display text-[clamp(52px,11vw,170px)] uppercase text-(--prt-ink)'>
           Pranish
           <br />
-          <span className='text-(--prt-page)'>Tuladhar</span>
+          <span>Tuladhar</span>
         </p>
 
         <div className='flex flex-wrap items-center justify-between gap-6 text-[14px]'>
@@ -21,13 +21,13 @@ export function SiteFooter() {
           <ul className='flex flex-wrap gap-6'>
             {site.socials.map(link => (
               <li key={link.label}>
-                <a href={link.href} target='_blank' rel='noreferrer' className='font-semibold text-(--prt-page) hover:underline'>
+                <a href={link.href} target='_blank' rel='noreferrer' className='font-semibold text-(--prt-ink) hover:underline'>
                   {link.label}
                 </a>
               </li>
             ))}
             <li>
-              <a href='/#contact'className='font-semibold text-(--prt-page) hover:underline'>
+              <a href='/#contact'className='font-semibold text-(--prt-ink) hover:underline'>
                 Start a project
               </a>
             </li>
@@ -49,10 +49,10 @@ export function FloatingWhatsApp() {
       href={href}
       target='_blank'
       rel='noreferrer'
-      className='fixed right-4 bottom-4 z-40 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#0f1b3d] px-5 text-[15px] font-semibold text-[#f5f7fb] shadow-[0_10px_30px_-10px_rgb(23_20_18/0.6)] transition-transform hover:-translate-y-0.5 sm:right-6 sm:bottom-6'
+      className='fixed right-4 bottom-4 z-40 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#0f1b3d] px-5 text-[15px] font-semibold text-[#f5f7fb] shadow-[0_10px_30px_-10px_rgb(15_27_61/0.5)] transition-transform hover:-translate-y-0.5 sm:right-6 sm:bottom-6'
       style={{ fontFamily: "'Figtree', ui-sans-serif, system-ui, sans-serif" }}
     >
-      <MessageCircle aria-hidden className='size-5 text-[#1f47c0]' />
+      <MessageCircle aria-hidden className='size-5 text-[#8ea8f5]' />
       Chat on WhatsApp
     </a>
   )
