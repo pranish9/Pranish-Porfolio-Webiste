@@ -95,7 +95,7 @@ export default function Home() {
         navStatus={{ label: 'Taking projects', detail: '[Month 2027]' }}
         name={{ first: 'Pranish', last: 'Tuladhar' }}
         intro={{
-          roles: ['Pranish Raj Tuladhar', 'Designer', 'Developer', 'Freelancer'],
+          roles: ['Pranish Raj Tuladhar', 'UI/UX Designer', 'DevOps Engineer', 'Full-stack Engineer', 'Freelance'],
           headline: ['Websites and apps', 'that turn visitors', 'into clients.'],
           description:
             'I design and build websites, web apps and brands. You work with me directly, with a fixed quote and weekly updates.'
