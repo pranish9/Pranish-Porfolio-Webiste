@@ -82,7 +82,7 @@ export const site = {
       type: 'UI/UX design',
       result: 'A platform that matches travellers in Nepal with verified local friends: city guides, local friend profiles, trip requests and itineraries. Website and mobile, in English, Nepali and Chinese, with traveller, local friend and admin views.',
       tech: ['Figma', 'Design system', 'Mobile and web'],
-      image: '/makelocaltrip.png',
+      image: '/makelocaltrip.webp',
       figma: 'https://www.figma.com/design/bOhslG7fKnvsN3c1i6oMvS/makelocaltrip?node-id=3263-101',
       cover: '#f6d4d0'
     },
@@ -93,7 +93,7 @@ export const site = {
       result: 'A site for a disaster risk reduction learning centre in Lalitpur: programmes, news, events with add-to-calendar, centre visits, volunteering and donations, for climate, health and disaster education across Nepal.',
       tech: ['Vite', 'Responsive design', 'Vercel'],
       live: 'https://bosai-mitra-website.vercel.app',
-      image: '/bosai-mitra.png',
+      image: '/bosai-mitra.webp',
       cover: '#d3e6e6'
     },
     {
@@ -104,7 +104,7 @@ export const site = {
       tech: ['Spring Boot', 'Azure AI', 'JavaScript'],
       repo: 'https://github.com/pranish9/AI-Resume-Analyzer-Smart-Resume-Insights-Scoring-Engine-Spring-boot-Hibernate-Spring-AI-Azure-OpenAI',
       video: 'https://www.youtube.com/watch?v=rHX43PKg65o',
-      image: '/resume-analyser.png',
+      image: '/resume-analyser.webp',
       cover: '#d3e3d2'
     },
     {

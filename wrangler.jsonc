@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pranish-porfolio-webiste",
+  "compatibility_date": "2026-12-01",
+  // Static site only: `npm run build` writes out/, and `npx wrangler deploy` uploads it as assets (no Worker code)
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
