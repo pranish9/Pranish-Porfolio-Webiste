@@ -11,7 +11,7 @@ export const site = {
   // Leave empty to hide every WhatsApp button; the contact form then sends by email only.
   whatsapp: '9779861882575',
 
-  replyTime: '[24 hours]',
+  replyTime: '24 hours',
   supportPeriod: '[30 days]',
   quoteTime: '[2 days]',
 
