@@ -290,9 +290,9 @@ const AuthorInkFilters = (props: SVGProps< SVGSVGElement >) => {
           values='0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0'
         />
         <feComponentTransfer>
-          <feFuncR type='table' tableValues='0.090 0.25 1 0.965' />
-          <feFuncG type='table' tableValues='0.078 0.215 0.282 0.957' />
-          <feFuncB type='table' tableValues='0.071 0.195 0.161 0.941' />
+          <feFuncR type='table' tableValues='0.090 0.25 0.122 0.965' />
+          <feFuncG type='table' tableValues='0.078 0.215 0.278 0.957' />
+          <feFuncB type='table' tableValues='0.071 0.195 0.753 0.941' />
         </feComponentTransfer>
       </filter>
 
@@ -1849,7 +1849,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 [data-slot='elias'],
 .ea-hero {
   --color-ea-page: #f6f4f0;
-  --color-ea-accent: #ff4829;
+  --color-ea-accent: #1f47c0;
   --color-ea-ink: #171412;
   --color-ea-muted: #77716e;
   --color-ea-paper: #efe9df;

@@ -65,4 +65,4 @@ One person who both designs and builds: user research and Figma prototypes on on
 
 ## Accessibility & Inclusion
 
-Body text meets 4.5:1 on the cream page (muted text was darkened for this); the orange accent is used for fills and large type only. Motion respects `prefers-reduced-motion`. Inferred, not confirmed: many local visitors browse on mid-range phones, so mobile performance and layout should come first.
+Body text meets 4.5:1 on the cream page (muted text was darkened for this); the blue accent (#1f47c0, chosen Dec 2026 for trust and to be easier on the eyes than the old orange) is used for fills and large type only. Motion respects `prefers-reduced-motion`. Inferred, not confirmed: many local visitors browse on mid-range phones, so mobile performance and layout should come first.

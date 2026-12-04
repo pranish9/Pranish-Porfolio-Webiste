@@ -52,7 +52,7 @@ export function FloatingWhatsApp() {
       className='fixed right-4 bottom-4 z-40 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#171412] px-5 text-[15px] font-semibold text-[#f6f4f0] shadow-[0_10px_30px_-10px_rgb(23_20_18/0.6)] transition-transform hover:-translate-y-0.5 sm:right-6 sm:bottom-6'
       style={{ fontFamily: "'Figtree', ui-sans-serif, system-ui, sans-serif" }}
     >
-      <MessageCircle aria-hidden className='size-5 text-[#ff4829]' />
+      <MessageCircle aria-hidden className='size-5 text-[#1f47c0]' />
       Chat on WhatsApp
     </a>
   )
