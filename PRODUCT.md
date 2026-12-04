@@ -34,7 +34,7 @@ One person who both designs and builds: user research and Figma prototypes on on
 - Starting prices (confirmed by Pranish, Dec 2026): websites from Rs 15,000 / $400, UI/UX and brand from Rs 20,000 / $300, full-stack from Rs 80,000 / $1,200. DevOps from Rs 20,000 / $300 is Claude's suggestion, not yet confirmed. NPR budget ranges in the contact form are estimates.
 - Reply time 24 hours, fixed quote within 2 days, 30 days of support after launch (confirmed by Pranish, Dec 2026).
 - Set from Claude's suggestions (Dec 2026), to confirm: websites take 3 to 5 weeks; payments by Payoneer or international bank transfer, plus eSewa, Khalti or local bank transfer in Nepal; hero availability "January 2027". The testimonial section is hidden until a real quote is supplied.
-- Undecided: the hero availability date (`[Month 2027]`), and a portrait photo for the hero.
+- Undecided: a portrait photo for the hero.
 
 ## Brand Commitments
 
