@@ -3,14 +3,19 @@ import type { ReactNode } from 'react'
 import './globals.css'
 
 export const metadata: Metadata = {
+  // Share images need absolute URLs
+  metadataBase: new URL('https://pranishtuladhar.com.np'),
   title: 'Pranish Raj Tuladhar | Websites, web apps and brands',
   description:
     'Independent designer and full-stack developer. Websites, web apps and brand design with a fixed quote and weekly progress updates.',
   openGraph: {
     title: 'Pranish Raj Tuladhar | Websites, web apps and brands',
     description: 'Websites and apps that win you clients. Fixed quote, weekly updates, code you own.',
-    type: 'website'
-  }
+    type: 'website',
+    // The hero at 1200x630, so link previews show it instead of the first project image
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Pranish Raj Tuladhar: websites and apps that turn visitors into clients' }]
+  },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] }
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {
