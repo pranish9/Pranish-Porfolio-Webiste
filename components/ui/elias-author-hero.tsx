@@ -290,9 +290,9 @@ const AuthorInkFilters = (props: SVGProps< SVGSVGElement >) => {
           values='0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0'
         />
         <feComponentTransfer>
-          <feFuncR type='table' tableValues='0.090 0.25 1 0.965' />
-          <feFuncG type='table' tableValues='0.078 0.215 0.282 0.957' />
-          <feFuncB type='table' tableValues='0.071 0.195 0.161 0.941' />
+          <feFuncR type='table' tableValues='0.098 0.25 0.078 0.957' />
+          <feFuncG type='table' tableValues='0.204 0.215 0.333 0.969' />
+          <feFuncB type='table' tableValues='0.361 0.195 0.851 1' />
         </feComponentTransfer>
       </filter>
 
@@ -1848,11 +1848,11 @@ const FILL = { width: '100%' } as const
 const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the component */
 [data-slot='elias'],
 .ea-hero {
-  --color-ea-page: #f6f4f0;
-  --color-ea-accent: #ff4829;
-  --color-ea-ink: #171412;
-  --color-ea-muted: #77716e;
-  --color-ea-paper: #efe9df;
+  --color-ea-page: #F4F7FF;
+  --color-ea-accent: #1455D9;
+  --color-ea-ink: #19345C;
+  --color-ea-muted: #55698A;
+  --color-ea-paper: #E7EEFC;
 
   --font-ea-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
   --font-ea-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
@@ -1977,7 +1977,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   gap: 6px;
   height: 44px;
   padding-inline: 16px;
-  border: 1px solid rgb(23 20 18 / 0.4);
+  border: 1px solid rgb(25 52 92 / 0.4);
   border-radius: 999px;
   color: var(--color-ea-ink);
   font-size: 12.5px;
@@ -2026,10 +2026,10 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   z-index: 40;
   min-width: 190px;
   padding: 6px;
-  border: 1px solid rgb(23 20 18 / 0.15);
+  border: 1px solid rgb(25 52 92 / 0.15);
   border-radius: 14px;
   background: var(--color-ea-page);
-  box-shadow: 0 12px 32px rgb(23 20 18 / 0.14);
+  box-shadow: 0 12px 32px rgb(25 52 92 / 0.14);
 }
 
 .ea-nav-dl-menu a {
@@ -2242,7 +2242,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   height: 44px;
   padding-inline: 20px 5px;
   overflow: hidden;
-  border: 1px solid rgb(23 20 18 / 0.4);
+  border: 1px solid rgb(25 52 92 / 0.4);
   border-radius: 999px;
   color: var(--color-ea-ink);
   font-size: 12.5px;
@@ -2551,7 +2551,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   padding: 24px 22px 18px;
   border-radius: 4px;
   background: #fbf9f5;
-  box-shadow: 0 18px 40px -18px rgb(23 20 18 / 0.45);
+  box-shadow: 0 18px 40px -18px rgb(25 52 92 / 0.45);
 }
 
 .ea-letter-eyebrow {
@@ -2697,8 +2697,8 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   border-radius: 6px;
   background: #e6dccb;
   box-shadow:
-    0 22px 40px -22px rgb(23 20 18 / 0.55),
-    0 2px 6px -2px rgb(23 20 18 / 0.18);
+    0 22px 40px -22px rgb(25 52 92 / 0.55),
+    0 2px 6px -2px rgb(25 52 92 / 0.18);
   container-type: inline-size;
   perspective: 900px;
 }
@@ -2713,10 +2713,10 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   height: 86%;
   border-radius: 3px;
   background:
-    repeating-linear-gradient(to bottom, transparent 0 9cqw, rgb(23 20 18 / 0.22) 9cqw 9.6cqw) 12% 22% / 62% 40%
+    repeating-linear-gradient(to bottom, transparent 0 9cqw, rgb(25 52 92 / 0.22) 9cqw 9.6cqw) 12% 22% / 62% 40%
       no-repeat,
     #fbf9f5;
-  box-shadow: 0 2px 6px rgb(23 20 18 / 0.15);
+  box-shadow: 0 2px 6px rgb(25 52 92 / 0.15);
 }
 
 .ea-envelope-side {
@@ -2744,7 +2744,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 .ea-envelope-flap {
   inset: 0 0 auto;
   height: 60%;
-  filter: drop-shadow(0 3px 3px rgb(23 20 18 / 0.18));
+  filter: drop-shadow(0 3px 3px rgb(25 52 92 / 0.18));
   transform-origin: top center;
 }
 
@@ -2766,11 +2766,11 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   aspect-ratio: 1;
   margin: -8.5cqw 0 0 -8.5cqw;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #ff7457, var(--color-ea-accent) 55%, #c9361c);
+  background: radial-gradient(circle at 35% 30%, #70A9FF, var(--color-ea-accent) 55%, #0E3FA3);
   box-shadow:
-    0 3px 6px rgb(23 20 18 / 0.3),
+    0 3px 6px rgb(25 52 92 / 0.3),
     inset 0 0 0 0.9cqw rgb(255 255 255 / 0.16);
-  color: rgb(246 244 240 / 0.9);
+  color: rgb(244 247 255 / 0.9);
   font-size: 7.5cqw;
   font-weight: 900;
   line-height: 1;
@@ -3190,7 +3190,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   width: 46cqh;
   height: 7cqh;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(23 20 18 / 0.35), transparent);
+  background: radial-gradient(closest-side, rgb(25 52 92 / 0.35), transparent);
   filter: blur(4px);
 }
 
@@ -3211,7 +3211,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   display: block;
   inset: 0;
   border-radius: 2px 5px 5px 2px;
-  background: color-mix(in srgb, var(--ea-cover, #171412) 78%, black);
+  background: color-mix(in srgb, var(--ea-cover, #19345C) 78%, black);
   transform: translateZ(calc(var(--ea-book-depth) / -2));
 }
 
@@ -3255,7 +3255,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   justify-content: center;
   gap: 2.5cqh;
   padding: 0 10% 0 14%;
-  background: linear-gradient(to right, rgb(23 20 18 / 0.12), transparent 14%), #fbf9f5;
+  background: linear-gradient(to right, rgb(25 52 92 / 0.12), transparent 14%), #fbf9f5;
   transform: translateZ(calc(var(--ea-book-depth) / 2 - 2px));
 }
 
@@ -3268,7 +3268,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 }
 
 .ea-book-page-text {
-  color: #2a2522;
+  color: #1E3A66;
   font-size: 3.8cqh;
   line-height: 1.5;
 }
@@ -3322,7 +3322,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   gap: 2.5cqh;
   padding: 0 12%;
   border-radius: 5px 2px 2px 5px;
-  background: linear-gradient(to left, rgb(23 20 18 / 0.12), transparent 14%), #fbf9f5;
+  background: linear-gradient(to left, rgb(25 52 92 / 0.12), transparent 14%), #fbf9f5;
   transform: rotateY(180deg);
 }
 

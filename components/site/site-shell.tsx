@@ -6,12 +6,14 @@ import type { ReactNode } from 'react'
  */
 const SITE_CSS = `
 .prt-site {
-  --prt-page: #f6f4f0;
-  --prt-paper: #efe9df;
-  --prt-ink: #171412;
-  --prt-muted: #5f5955;
-  --prt-accent: #ff4829;
-  --prt-line: rgb(23 20 18 / 0.14);
+  --prt-page: #F4F7FF;
+  --prt-paper: #E7EEFC;
+  --prt-ink: #19345C;
+  --prt-muted: #4A5F80;
+  --prt-accent: #1455D9;
+  /* The secondary blue: the accent on the navy bands (process, contact, footer), where the main blue would disappear */
+  --prt-accent-2: #70A9FF;
+  --prt-line: rgb(25 52 92 / 0.14);
   background: var(--prt-page);
   color: var(--prt-ink);
   font-family: 'Figtree', ui-sans-serif, system-ui, sans-serif;

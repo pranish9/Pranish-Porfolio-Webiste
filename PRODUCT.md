@@ -65,4 +65,4 @@ One person who both designs and builds: user research and Figma prototypes on on
 
 ## Accessibility & Inclusion
 
-Body text meets 4.5:1 on the cream page (muted text was darkened for this); the orange accent is used for fills and large type only. Motion respects `prefers-reduced-motion`. Inferred, not confirmed: many local visitors browse on mid-range phones, so mobile performance and layout should come first.
+Body text meets 4.5:1 on the page (muted text was darkened for this); the palette is Royal Blue (chosen by Pranish, Dec 2026): main #1455D9 (name, buttons, highlights; white text on it), secondary #70A9FF (accents on the navy sections only; too light for the pale page), text #19345C, page #F4F7FF; the main blue is used for fills and large type only. Motion respects `prefers-reduced-motion`. Inferred, not confirmed: many local visitors browse on mid-range phones, so mobile performance and layout should come first.

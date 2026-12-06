@@ -34,7 +34,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     coverLines: ['Websites', '& web', 'apps'],
     topics: ['Design', 'Build', 'SEO'],
     art: 'sunrise',
-    colors: { cover: '#f8dccb', type: '#171412', spine: '#ff9f80' },
+    colors: { cover: '#f8dccb', type: '#19345C', spine: '#ff9f80' },
     chapter: 'What you get',
     chapterTitle: 'Pages that sell',
     text: 'A fast, mobile-first site that explains what you do in seconds and asks visitors to act: contact forms, WhatsApp and bookings wired straight to you.'
@@ -45,7 +45,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     coverLines: ['UI/UX', '& brand', 'design'],
     topics: ['Logo', 'Figma', 'Systems'],
     art: 'path',
-    colors: { cover: '#e2daf0', type: '#171412', spine: '#b4a6d8' },
+    colors: { cover: '#e2daf0', type: '#19345C', spine: '#b4a6d8' },
     chapter: 'What you get',
     chapterTitle: 'Look like a company',
     text: 'A logo, colours and type that make a small business look established, and app screens people understand without a manual.'
@@ -56,7 +56,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     coverLines: ['Full-', 'stack', 'builds'],
     topics: ['Frontend', 'Backend', 'Deploy'],
     art: 'lamp',
-    colors: { cover: '#d3e3d2', type: '#171412', spine: '#8fb59a' },
+    colors: { cover: '#d3e3d2', type: '#19345C', spine: '#8fb59a' },
     chapter: 'What you get',
     chapterTitle: 'One person, whole stack',
     text: 'Dashboards, logins, payments and APIs, designed, built and deployed by the same person, so nothing gets lost between teams.'
@@ -67,7 +67,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     coverLines: ['Care', '& sup-', 'port'],
     topics: ['Fixes', 'Updates', 'Hosting'],
     art: 'days',
-    colors: { cover: '#d3e6f1', type: '#171412', spine: '#a3c8de' },
+    colors: { cover: '#d3e6f1', type: '#19345C', spine: '#a3c8de' },
     chapter: 'What you get',
     chapterTitle: 'Still here next month',
     text: `Every launch includes ${site.supportPeriod} of fixes. After that, a small monthly plan keeps your site updated, backed up and fast.`

@@ -24,7 +24,7 @@ function Chip({ label, on, onClick }: { label: string; on: boolean; onClick: () 
       className={`min-h-11 rounded-full border px-4 text-[14px] font-semibold transition-colors ${
         on
           ? 'border-(--prt-ink) bg-(--prt-ink) text-(--prt-page)'
-          : 'border-[#9a938d] bg-white text-(--prt-ink) hover:border-(--prt-ink)'
+          : 'border-[#8293AE] bg-white text-(--prt-ink) hover:border-(--prt-ink)'
       }`}
     >
       {label}
@@ -82,7 +82,7 @@ export function ContactSection() {
   }
 
   const fieldClass =
-    'w-full rounded-lg border border-[#9a938d] bg-white px-4 text-[16px] text-(--prt-ink) placeholder:text-[#6f6964]'
+    'w-full rounded-lg border border-[#8293AE] bg-white px-4 text-[16px] text-(--prt-ink) placeholder:text-[#5E6F8A]'
 
   return (
     <section id='contact' aria-labelledby='contact-title' className='bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
@@ -91,18 +91,18 @@ export function ContactSection() {
           <h2 id='contact-title' className='prt-display text-[clamp(44px,6vw,88px)]'>
             Tell me about your project.
           </h2>
-          <p className='max-w-[36ch] text-[17px] leading-relaxed text-[#cfc9c2]'>
+          <p className='max-w-[36ch] text-[17px] leading-relaxed text-[#C9D3E3]'>
             Answer a few quick questions. I reply within {site.replyTime} with next steps and a time for your free call.
           </p>
           <div className='flex flex-col gap-3 pt-2 text-[16px] font-semibold'>
             {canWhatsapp && (
               <a href={whatsappLink() ?? '#'} className='inline-flex w-fit items-center gap-3 hover:underline'>
-                <MessageCircle aria-hidden className='size-5 text-(--prt-accent)' />
+                <MessageCircle aria-hidden className='size-5 text-(--prt-accent-2)' />
                 Chat on WhatsApp
               </a>
             )}
             <a href={`mailto:${site.email}`} className='inline-flex w-fit items-center gap-3 hover:underline'>
-              <Mail aria-hidden className='size-5 text-(--prt-accent)' />
+              <Mail aria-hidden className='size-5 text-(--prt-accent-2)' />
               {site.email}
             </a>
           </div>
@@ -148,7 +148,7 @@ export function ContactSection() {
                 {/* Floated so the legend stays the fieldset's first child while sitting on one line with the switch */}
                 <legend className='float-left mb-3 pt-2 text-[15px] font-semibold'>Budget</legend>
                 <div className='mb-3 flex justify-end'>
-                  <div role='group' aria-label='Currency' className='flex rounded-full border border-[#9a938d] p-0.5 text-[13px] font-semibold'>
+                  <div role='group' aria-label='Currency' className='flex rounded-full border border-[#8293AE] p-0.5 text-[13px] font-semibold'>
                     {(Object.keys(BUDGETS) as Currency[]).map(code => (
                       <button
                         key={code}
@@ -233,7 +233,7 @@ export function ContactSection() {
                 {canWhatsapp && (
                   <button
                     type='submit'
-                    className='inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-ink) transition-transform hover:-translate-y-0.5'
+                    className='inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-page) transition-transform hover:-translate-y-0.5'
                   >
                     <MessageCircle aria-hidden className='size-5' />
                     Send on WhatsApp
@@ -245,7 +245,7 @@ export function ContactSection() {
                   className={
                     canWhatsapp
                       ? 'inline-flex min-h-13 items-center gap-2 rounded-full border border-(--prt-ink) px-6 text-[16px] font-semibold'
-                      : 'inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-ink) transition-transform hover:-translate-y-0.5'
+                      : 'inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-page) transition-transform hover:-translate-y-0.5'
                   }
                 >
                   <Mail aria-hidden className='size-5' />

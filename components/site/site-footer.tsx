@@ -5,10 +5,10 @@ export function SiteFooter() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className='overflow-hidden bg-(--prt-ink) pb-10 text-[#cfc9c2]'>
+    <footer className='overflow-hidden bg-(--prt-ink) pb-10 text-[#C9D3E3]'>
       <div className='prt-wrap flex flex-col gap-10 border-t border-white/15 pt-14'>
         {/* The hero's giant name, echoed as the page's sign-off */}
-        <p aria-hidden className='prt-display text-[clamp(52px,11vw,170px)] uppercase text-(--prt-accent)'>
+        <p aria-hidden className='prt-display text-[clamp(52px,11vw,170px)] uppercase text-(--prt-accent-2)'>
           Pranish
           <br />
           <span className='text-(--prt-page)'>Tuladhar</span>
@@ -49,10 +49,10 @@ export function FloatingWhatsApp() {
       href={href}
       target='_blank'
       rel='noreferrer'
-      className='fixed right-4 bottom-4 z-40 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#171412] px-5 text-[15px] font-semibold text-[#f6f4f0] shadow-[0_10px_30px_-10px_rgb(23_20_18/0.6)] transition-transform hover:-translate-y-0.5 sm:right-6 sm:bottom-6'
+      className='fixed right-4 bottom-4 z-40 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#19345C] px-5 text-[15px] font-semibold text-[#F4F7FF] shadow-[0_10px_30px_-10px_rgb(25_52_92/0.6)] transition-transform hover:-translate-y-0.5 sm:right-6 sm:bottom-6'
       style={{ fontFamily: "'Figtree', ui-sans-serif, system-ui, sans-serif" }}
     >
-      <MessageCircle aria-hidden className='size-5 text-[#ff4829]' />
+      <MessageCircle aria-hidden className='size-5 text-[#70A9FF]' />
       Chat on WhatsApp
     </a>
   )
