@@ -24,7 +24,7 @@ function Chip({ label, on, onClick }: { label: string; on: boolean; onClick: () 
       className={`min-h-11 rounded-full border px-4 text-[14px] font-semibold transition-colors ${
         on
           ? 'border-(--prt-ink) bg-(--prt-ink) text-(--prt-page)'
-          : 'border-[#7f899b] bg-white text-(--prt-ink) hover:border-(--prt-ink)'
+          : 'border-[#9a938d] bg-white text-(--prt-ink) hover:border-(--prt-ink)'
       }`}
     >
       {label}
@@ -82,16 +82,16 @@ export function ContactSection() {
   }
 
   const fieldClass =
-    'w-full rounded-lg border border-[#7f899b] bg-white px-4 text-[16px] text-(--prt-ink) placeholder:text-[#5f697b]'
+    'w-full rounded-lg border border-[#9a938d] bg-white px-4 text-[16px] text-(--prt-ink) placeholder:text-[#6f6964]'
 
   return (
-    <section id='contact' aria-labelledby='contact-title' className='bg-(--prt-paper) py-24 lg:py-32'>
+    <section id='contact' aria-labelledby='contact-title' className='bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
       <div className='prt-wrap grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:gap-20'>
         <div className='flex flex-col gap-6'>
           <h2 id='contact-title' className='prt-display text-[clamp(44px,6vw,88px)]'>
             Tell me about your project.
           </h2>
-          <p className='max-w-[36ch] text-[17px] leading-relaxed text-(--prt-muted)'>
+          <p className='max-w-[36ch] text-[17px] leading-relaxed text-[#cfc9c2]'>
             Answer a few quick questions. I reply within {site.replyTime} with next steps and a time for your free call.
           </p>
           <div className='flex flex-col gap-3 pt-2 text-[16px] font-semibold'>
@@ -108,7 +108,7 @@ export function ContactSection() {
           </div>
         </div>
 
-        <div className='rounded-2xl border border-(--prt-line) bg-white p-6 text-(--prt-ink) sm:p-10'>
+        <div className='rounded-2xl bg-(--prt-page) p-6 text-(--prt-ink) sm:p-10'>
           {sentVia ? (
             <div role='status' className='flex flex-col items-start gap-4 py-6'>
               <h3 className='prt-display text-[36px]'>Almost done</h3>
@@ -148,7 +148,7 @@ export function ContactSection() {
                 {/* Floated so the legend stays the fieldset's first child while sitting on one line with the switch */}
                 <legend className='float-left mb-3 pt-2 text-[15px] font-semibold'>Budget</legend>
                 <div className='mb-3 flex justify-end'>
-                  <div role='group' aria-label='Currency' className='flex rounded-full border border-[#7f899b] p-0.5 text-[13px] font-semibold'>
+                  <div role='group' aria-label='Currency' className='flex rounded-full border border-[#9a938d] p-0.5 text-[13px] font-semibold'>
                     {(Object.keys(BUDGETS) as Currency[]).map(code => (
                       <button
                         key={code}
@@ -233,7 +233,7 @@ export function ContactSection() {
                 {canWhatsapp && (
                   <button
                     type='submit'
-                    className='inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-warm) px-6 text-[16px] font-bold text-(--prt-ink) transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-(--prt-warm-hover)'
+                    className='inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-ink) transition-transform hover:-translate-y-0.5'
                   >
                     <MessageCircle aria-hidden className='size-5' />
                     Send on WhatsApp
@@ -245,7 +245,7 @@ export function ContactSection() {
                   className={
                     canWhatsapp
                       ? 'inline-flex min-h-13 items-center gap-2 rounded-full border border-(--prt-ink) px-6 text-[16px] font-semibold'
-                      : 'inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-warm) px-6 text-[16px] font-bold text-(--prt-ink) transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-(--prt-warm-hover)'
+                      : 'inline-flex min-h-13 items-center gap-2 rounded-full bg-(--prt-accent) px-6 text-[16px] font-bold text-(--prt-ink) transition-transform hover:-translate-y-0.5'
                   }
                 >
                   <Mail aria-hidden className='size-5' />

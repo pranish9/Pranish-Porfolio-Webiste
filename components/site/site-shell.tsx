@@ -2,16 +2,16 @@ import type { ReactNode } from 'react'
 
 /**
  * The hero's palette, fonts and gutters for the sections below it. Muted text is a shade darker than the
- * hero's so body copy passes 4.5:1 on the cream page; the blue accent (trust, calm on the eyes) is used for fills and large type only.
+ * hero's so body copy passes 4.5:1 on the cream page; the orange is used for fills and large type only.
  */
 const SITE_CSS = `
 .prt-site {
-  --prt-page: #f5f7fb;
-  --prt-paper: #eaeef6;
-  --prt-ink: #0f1b3d;
-  --prt-muted: #4f5a6e;
-  --prt-accent: #1f47c0;
-  --prt-line: rgb(15 27 61 / 0.14);
+  --prt-page: #f6f4f0;
+  --prt-paper: #efe9df;
+  --prt-ink: #171412;
+  --prt-muted: #5f5955;
+  --prt-accent: #ff4829;
+  --prt-line: rgb(23 20 18 / 0.14);
   background: var(--prt-page);
   color: var(--prt-ink);
   font-family: 'Figtree', ui-sans-serif, system-ui, sans-serif;

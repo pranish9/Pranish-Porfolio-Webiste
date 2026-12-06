@@ -15,7 +15,7 @@ export function ServicesSection() {
           </p>
           <a
             href='#contact'
-            className='mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-(--prt-warm) px-6 py-3.5 text-[15px] font-semibold text-(--prt-ink) transition-colors hover:bg-(--prt-warm-hover)'
+            className='mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-(--prt-ink) px-6 py-3.5 text-[15px] font-semibold text-(--prt-page) transition-colors hover:bg-black'
           >
             Get a fixed quote
             <ArrowUpRight aria-hidden className='size-4' />
