@@ -22,7 +22,14 @@ const NAME_FIT_CSS = `
 .prt-hero .ea-name-last { font-size: 18cqw; }
 
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
-  .prt-hero .ea-name-first { font-size: calc(250 * var(--ea-u)); }
+  /*
+   * PRANISH is sized to end before the service card (at 250 units its H ran under it); it drops 40 units so its
+   * baseline, and so the gap above TULADHAR, stays where the 250 unit size put it (caps are 0.727em: 182 to 142)
+   */
+  .prt-hero .ea-name-first {
+    top: calc(var(--ea-top) + 40 * var(--ea-u) - 0.136em);
+    font-size: calc(196 * var(--ea-u));
+  }
   .prt-hero .ea-name-last { font-size: calc(185 * var(--ea-u)); }
 }
 `
