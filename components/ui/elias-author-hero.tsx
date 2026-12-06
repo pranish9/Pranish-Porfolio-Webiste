@@ -755,8 +755,8 @@ const InkSplash = ({ onOpen }: InkSplashProps) => {
 
       {/* Centred in the whole screen, not under the label row, so the name sits at the true middle */}
       <div className='pointer-events-none absolute inset-0 flex items-center justify-center'>
-        {/* The view box hugs the letters (S top to O bottom) with equal margins above and below */}
-        <svg viewBox='0 23 1000 414' className='ea-splash-name font-ea-display font-black'>
+        {/* The view box hugs PRANISH (198, caps 144 high) over TULADHAR (160, caps 116 high), 30 units clear all round; both fit inside the pen's 1000 unit wipe */}
+        <svg viewBox='0 0 1000 350' className='ea-splash-name font-ea-display font-black'>
           <defs>
             <clipPath id={wipeId}>
               {/* The pen: a wipe that crosses the name left to right, leaving the outlines behind it */}
@@ -775,7 +775,7 @@ const InkSplash = ({ onOpen }: InkSplashProps) => {
               {/* The light: it slides in from the left, widening until it has flooded every letter */}
               <m.circle
                 cx={0}
-                cy={230}
+                cy={175}
                 r={FLOOD.fromRadius}
                 initial={{ x: -260, scale: 1 }}
                 animate={tracing ? { x: 500, scale: FLOOD.toRadius / FLOOD.fromRadius } : undefined}
@@ -786,19 +786,19 @@ const InkSplash = ({ onOpen }: InkSplashProps) => {
 
           {/* Outlines come from the letters' silhouettes, so overlapping shapes inside a letter never show */}
           <g clipPath={`url(#${wipeId})`} filter='url(#ea-ink-outline)' textAnchor='middle'>
-            <text x={500} y={255} fontSize={300} letterSpacing='0.02em' fill='var(--color-ea-accent)'>
+            <text x={500} y={174} fontSize={198} letterSpacing='0.02em' fill='var(--color-ea-accent)'>
               {NAME.first.toUpperCase()}
             </text>
-            <text x={500} y={424} fontSize={196} letterSpacing='0.02em' fill='var(--color-ea-page)'>
+            <text x={500} y={320} fontSize={160} letterSpacing='0.02em' fill='var(--color-ea-page)'>
               {NAME.last.toUpperCase()}
             </text>
           </g>
 
           <g clipPath={`url(#${clipId})`} textAnchor='middle'>
-            <text x={500} y={255} fontSize={300} letterSpacing='0.02em' fill='var(--color-ea-accent)'>
+            <text x={500} y={174} fontSize={198} letterSpacing='0.02em' fill='var(--color-ea-accent)'>
               {NAME.first.toUpperCase()}
             </text>
-            <text x={500} y={424} fontSize={196} letterSpacing='0.02em' fill='var(--color-ea-page)'>
+            <text x={500} y={320} fontSize={160} letterSpacing='0.02em' fill='var(--color-ea-page)'>
               {NAME.last.toUpperCase()}
             </text>
           </g>

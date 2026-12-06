@@ -21,6 +21,11 @@ const NAME_FIT_CSS = `
 .prt-hero .ea-name-first { font-size: 22cqw; }
 .prt-hero .ea-name-last { font-size: 18cqw; }
 
+/* Phones and tablets: the photo starts lower than the demo's 9cqw so the hair clears TULADHAR */
+@media not all and (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+  .prt-hero .ea-portrait { top: 15cqw; height: calc(100% - 15cqw); }
+}
+
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
   /*
    * PRANISH is sized to end before the service card (at 250 units its H ran under it); it drops 40 units so its
@@ -31,6 +36,14 @@ const NAME_FIT_CSS = `
     font-size: calc(196 * var(--ea-u));
   }
   .prt-hero .ea-name-last { font-size: calc(185 * var(--ea-u)); }
+
+  /*
+   * The photo stands under TULADHAR instead of over it, so the whole name stays readable: its head starts 20 units
+   * below the baseline. The cut-out's top 20.57% is transparent padding (303 of 1473px), hence the 0.7943.
+   */
+  .prt-hero .ea-canvas {
+    --ea-portrait-h: calc((100cqh - var(--ea-last-base) - 20 * var(--ea-u)) / 0.7943);
+  }
 }
 `
 
@@ -108,17 +121,8 @@ export default function Home() {
           description:
             'I design and build websites, web apps and brands. You work with me directly, with a fixed quote and weekly updates.'
         }}
-        /**
-         * Add Pranish's photo here: a transparent PNG or WebP cut out at the waist (about 1072 x 1336),
-         * saved as /public/pranish-cutout.webp
-         *
-         * portrait={{
-         *   src: '/pranish-cutout.webp',
-         *   width: 1072,
-         *   height: 1336,
-         *   alt: 'Pranish Raj Tuladhar'
-         * }}
-         */
+        // Cut out from Pictures/IMG_5394.JPG and padded at the top to the hero's 1072 x 1336 portrait shape
+        portrait={{ src: '/pranish-cutout.webp', width: 1072, height: 1336, alt: 'Pranish Raj Tuladhar' }}
         books={SERVICES}
         bookCard={{ href: '#services', open: 'Open', close: 'Close and show the next service', folio: 'PRT' }}
         letter={{
