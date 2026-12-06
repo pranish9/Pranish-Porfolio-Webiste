@@ -2147,14 +2147,14 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 }
 
 /**
- * From 640px the navbar is one row: the wordmark in the exact centre and the four links mirroring each other
- * around it with one equal gap (--ea-nav-gap); the contact button ends on the right edge. Type and spacing
- * follow the screen only within set limits, tighter on a tablet so everything fits on the row.
+ * From 1024px the navbar is one row: the wordmark in the exact centre and the four links mirroring each other
+ * around it with one equal gap (--ea-nav-gap); the CV menu and contact button end on the right edge. On a tablet
+ * that row has no room for the CV pill, so it keeps the two rows.
  */
-@media (min-width: 640px) {
+@media (min-width: 1024px) {
   .ea-nav {
     --ea-nav-u: calc(100cqw / 1280);
-    --ea-nav-gap: clamp(16px, 2.6vw, 28px);
+    --ea-nav-gap: clamp(36px, 64 * var(--ea-nav-u), 80px);
     grid-template-columns: 1fr auto 1fr;
     grid-template-areas: 'left logo right';
     justify-content: normal;
@@ -2195,12 +2195,6 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 
   .ea-nav-logo {
     font-size: clamp(26px, 29 * var(--ea-nav-u), 32px);
-  }
-}
-
-@media (min-width: 1024px) {
-  .ea-nav {
-    --ea-nav-gap: clamp(36px, 64 * var(--ea-nav-u), 80px);
   }
 }
 

@@ -117,7 +117,7 @@ export default function Home() {
         name={{ first: 'Pranish', last: 'Tuladhar' }}
         intro={{
           // Plain words first: visitors who are not in tech should know in one glance what this is and who it is for
-          roles: ['Freelance website designer', 'Kathmandu, Nepal'],
+          roles: ['Full-stack & DevOps engineer', 'Freelance website designer', 'Kathmandu, Nepal'],
           headline: ['I build websites', 'and apps for', 'your business.'],
           description:
             'For shops, clinics, schools and startups. I design it, build it and put it online, for one fixed price.',
