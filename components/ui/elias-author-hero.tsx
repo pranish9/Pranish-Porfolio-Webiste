@@ -1947,7 +1947,7 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
 }
 
 /**
- * Navbar below 1024px: the logo centred on the first row with the contact button at its right end, and the four
+ * Navbar below 1024px: the logo at the left of the first row with the CV and contact buttons at its right end, and the four
  * links spread across the second row with equal space between them (the two link lists dissolve into the grid,
  * which spaces its four columns evenly). From 1024px it becomes a single row.
  */
@@ -1964,10 +1964,11 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   padding-block: 14px 6px;
 }
 
+/* On the first row the wordmark sits at the left edge, so the CV and contact buttons on the right never cover it */
 .ea-nav-logo {
   grid-row: 1;
   grid-column: 1 / -1;
-  justify-self: center;
+  justify-self: start;
 }
 
 .ea-nav-cta {
