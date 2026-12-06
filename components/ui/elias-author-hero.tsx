@@ -133,8 +133,8 @@ export interface EliasProps {
   navStatus?: { label: string; detail: string }
   /** The two giant name lines: the first in the accent colour, the second in ink. Default: empty */
   name?: { first: string; last: string }
-  /** Roles, the hand-broken headline lines and the description under them. Default: empty */
-  intro?: { roles: string[]; headline: string[]; description: string }
+  /** Roles, the hand-broken headline lines, the description under them and an optional button after it. Default: empty */
+  intro?: { roles: string[]; headline: string[]; description: string; cta?: { label: string; href: string } }
   /** The cut-out portrait (transparent, cropped at the waist); omit to render without one */
   portrait?: { src: string; alt: string; width: number; height: number }
   /** Books shown one at a time in the book card; omit to hide the card. Default: none */
@@ -196,7 +196,7 @@ interface EliasContextValue {
   NAV_DOWNLOADS: { label: string; href: string }[]
   NAV_STATUS: { label: string; detail: string }
   NAME: { first: string; last: string }
-  INTRO: { roles: string[]; headline: string[]; description: string }
+  INTRO: NonNullable< EliasProps['intro'] >
   IMAGES: { portrait: { src: string; alt: string; width: number; height: number } | undefined }
   BOOKS: EliasBook[]
   BOOK_CARD: { href: string; open: string; close: string; folio: string }
@@ -1006,6 +1006,19 @@ const AuthorIntro = () => {
       >
         {INTRO.description}
       </m.p>
+
+      {INTRO.cta && (
+        <m.a
+          href={INTRO.cta.href}
+          className='ea-intro-cta bg-ea-accent text-ea-page inline-flex min-h-12 w-fit items-center gap-2 rounded-full px-6 text-[15px] font-semibold transition-transform hover:-translate-y-0.5'
+          initial={{ opacity: 0, transform: 'translateY(10px)' }}
+          animate={started ? { opacity: 1, transform: 'translateY(0px)' } : undefined}
+          transition={reveal(reduceMotion, start + 0.65, 0.9)}
+        >
+          {INTRO.cta.label}
+          <ArrowUpRightIcon aria-hidden className='size-4' strokeWidth={2.25} />
+        </m.a>
+      )}
     </div>
   )
 }
@@ -2485,6 +2498,10 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   max-width: 260px;
   font-size: 15px;
   line-height: 1.55;
+}
+
+.ea-intro-cta {
+  margin-top: 20px;
 }
 
 .ea-book {

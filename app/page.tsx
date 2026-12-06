@@ -49,7 +49,7 @@ const NAME_FIT_CSS = `
 
 const SERVICES: NonNullable< EliasProps['books'] > = [
   {
-    label: 'Most requested',
+    label: 'Service · most requested',
     title: 'Websites and Web Apps',
     coverLines: ['Websites', '& web', 'apps'],
     topics: ['Design', 'Build', 'SEO'],
@@ -60,7 +60,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     text: 'A fast, mobile-first site that explains what you do in seconds and asks visitors to act: contact forms, WhatsApp and bookings wired straight to you.'
   },
   {
-    label: 'Also offered',
+    label: 'Service I offer',
     title: 'UI/UX and Brand Design',
     coverLines: ['UI/UX', '& brand', 'design'],
     topics: ['Logo', 'Figma', 'Systems'],
@@ -71,7 +71,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     text: 'A logo, colours and type that make a small business look established, and app screens people understand without a manual.'
   },
   {
-    label: 'Also offered',
+    label: 'Service I offer',
     title: 'Full-Stack Development',
     coverLines: ['Full-', 'stack', 'builds'],
     topics: ['Frontend', 'Backend', 'Deploy'],
@@ -82,7 +82,7 @@ const SERVICES: NonNullable< EliasProps['books'] > = [
     text: 'Dashboards, logins, payments and APIs, designed, built and deployed by the same person, so nothing gets lost between teams.'
   },
   {
-    label: 'After launch',
+    label: 'Service · after launch',
     title: 'Care and Support',
     coverLines: ['Care', '& sup-', 'port'],
     topics: ['Fixes', 'Updates', 'Hosting'],
@@ -116,10 +116,12 @@ export default function Home() {
         navStatus={{ label: 'Taking projects', detail: 'January 2027' }}
         name={{ first: 'Pranish', last: 'Tuladhar' }}
         intro={{
-          roles: ['Pranish Raj Tuladhar', 'UI/UX Designer', 'DevOps Engineer', 'Full-stack Engineer', 'Freelance'],
-          headline: ['Websites and apps', 'that turn visitors', 'into clients.'],
+          // Plain words first: visitors who are not in tech should know in one glance what this is and who it is for
+          roles: ['Freelance website designer', 'Kathmandu, Nepal'],
+          headline: ['I build websites', 'and apps for', 'your business.'],
           description:
-            'I design and build websites, web apps and brands. You work with me directly, with a fixed quote and weekly updates.'
+            'For shops, clinics, schools and startups. I design it, build it and put it online, for one fixed price.',
+          cta: { label: 'Get a free quote', href: '#contact' }
         }}
         // Cut out from Pictures/IMG_5394.JPG and padded at the top to the hero's 1072 x 1336 portrait shape
         portrait={{ src: '/pranish-cutout.webp', width: 1072, height: 1336, alt: 'Pranish Raj Tuladhar' }}
