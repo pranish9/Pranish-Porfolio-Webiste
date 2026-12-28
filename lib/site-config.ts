@@ -149,10 +149,17 @@ export const site = {
   experience: [
     {
       kind: 'Work',
+      role: 'Junior Software Engineer',
+      org: 'J-NEX Nepal',
+      period: 'Dec 2026 – Present',
+      summary: 'Joined the engineering team after my full-stack and DevOps internship at the company.'
+    },
+    {
+      kind: 'Work',
       role: 'Full Stack and DevOps Engineer (Internship)',
       org: 'J-NEX Nepal',
-      period: 'Sept 2026 – Present',
-      summary: 'On-site in Kirtipur. Building full-stack features with a focus on UI and UX, and running DevOps: build pipelines, deployments and the servers the products run on.'
+      period: 'Sept 2026 – Dec 2026',
+      summary: 'On-site in Kirtipur. Built full-stack features with a focus on UI and UX, and ran DevOps: build pipelines, deployments and the servers the products run on.'
     },
     {
       kind: 'Work',
