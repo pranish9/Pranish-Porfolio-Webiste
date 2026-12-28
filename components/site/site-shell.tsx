@@ -36,6 +36,53 @@ const SITE_CSS = `
 .prt-faq-icon { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
 .prt-faq details[open] .prt-faq-icon { transform: rotate(45deg); }
 @media (prefers-reduced-motion: reduce) { .prt-faq-icon { transition: none; } }
+
+/*
+ * Section transitions: each band slides over the one before it like a sheet, and squares its corners as it settles.
+ * Tied to the scroll in CSS only; browsers without scroll timelines, and reduced motion, get the plain page.
+ */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .prt-site :is(section, footer) { view-timeline: --prt-section; }
+    .prt-sheet {
+      position: relative;
+      z-index: 1;
+      margin-top: -40px;
+      animation: prt-sheet linear both;
+      animation-timeline: --prt-section;
+      animation-range: entry 0% entry 100%;
+    }
+    /* The covered section lags behind; 50px plus the 40px overlap stays inside its 96px bottom padding */
+    section:has(+ .prt-sheet) > * {
+      animation: prt-lag linear both;
+      animation-timeline: --prt-section;
+      animation-range: exit 0% exit 100%;
+    }
+    .prt-site section h2 {
+      animation: prt-heading ease-out both;
+      animation-timeline: view();
+      animation-range: entry 40% cover 38%;
+    }
+    .prt-signoff {
+      animation: prt-signoff ease-out both;
+      animation-timeline: --prt-section;
+      animation-range: entry 15% entry 100%;
+    }
+  }
+}
+@keyframes prt-sheet {
+  from { clip-path: inset(0 round clamp(32px, 6vw, 88px) clamp(32px, 6vw, 88px) 0 0); }
+  to { clip-path: inset(0 round 0 0 0 0); }
+}
+@keyframes prt-lag { to { transform: translateY(50px); } }
+@keyframes prt-heading {
+  from { clip-path: inset(-10% -5% 100% -5%); transform: translateY(70%); }
+  to { clip-path: inset(-10% -5% -20% -5%); transform: none; }
+}
+@keyframes prt-signoff {
+  from { clip-path: inset(-10% -5% 100% -5%); transform: translateY(60%); }
+  to { clip-path: inset(-10% -5% -10% -5%); transform: none; }
+}
 `
 
 export function SiteShell({ children }: { children: ReactNode }) {

@@ -21,7 +21,7 @@ const STEPS = [
 
 export function ProcessSection() {
   return (
-    <section id='process' aria-labelledby='process-title' className='bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
+    <section id='process' aria-labelledby='process-title' className='prt-sheet bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
       <div className='prt-wrap flex flex-col gap-16'>
         <h2 id='process-title' className='prt-display max-w-[16ch] text-[clamp(40px,5vw,72px)]'>
           From first message to launch in four steps.

@@ -90,7 +90,7 @@ export function ProjectCard({ project }: { project: Project }) {
 
 export function WorkSection() {
   return (
-    <section id='work' aria-labelledby='work-title' className='bg-(--prt-paper) py-24 lg:py-32'>
+    <section id='work' aria-labelledby='work-title' className='prt-sheet bg-(--prt-paper) py-24 lg:py-32'>
       <div className='prt-wrap flex flex-col gap-14'>
         <div className='flex flex-wrap items-end justify-between gap-6'>
           <h2 id='work-title' className='prt-display text-[clamp(40px,5vw,72px)]'>

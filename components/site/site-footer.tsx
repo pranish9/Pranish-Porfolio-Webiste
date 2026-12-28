@@ -8,7 +8,7 @@ export function SiteFooter() {
     <footer className='overflow-hidden bg-(--prt-ink) pb-10 text-[#C9D3E3]'>
       <div className='prt-wrap flex flex-col gap-10 border-t border-white/15 pt-14'>
         {/* The hero's giant name, echoed as the page's sign-off */}
-        <p aria-hidden className='prt-display text-[clamp(52px,11vw,170px)] uppercase text-(--prt-accent-2)'>
+        <p aria-hidden className='prt-signoff prt-display text-[clamp(52px,11vw,170px)] uppercase text-(--prt-accent-2)'>
           Pranish
           <br />
           <span className='text-(--prt-page)'>Tuladhar</span>

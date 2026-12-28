@@ -71,7 +71,7 @@ export default function WorkPage() {
           </div>
         </section>
 
-        <section id='experience' aria-labelledby='experience-title' className='scroll-mt-12 bg-(--prt-paper) py-24 lg:py-32'>
+        <section id='experience' aria-labelledby='experience-title' className='prt-sheet scroll-mt-12 bg-(--prt-paper) py-24 lg:py-32'>
           <dl className='prt-wrap mb-20 grid grid-cols-2 gap-x-8 gap-y-10 border-b border-(--prt-line) pb-16 lg:grid-cols-4'>
             {site.stats.map(stat => (
               <div key={stat.label} className='flex flex-col-reverse gap-2'>

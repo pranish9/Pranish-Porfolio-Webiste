@@ -85,7 +85,7 @@ export function ContactSection() {
     'w-full rounded-lg border border-[#8293AE] bg-white px-4 text-[16px] text-(--prt-ink) placeholder:text-[#5E6F8A]'
 
   return (
-    <section id='contact' aria-labelledby='contact-title' className='bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
+    <section id='contact' aria-labelledby='contact-title' className='prt-sheet bg-(--prt-ink) py-24 text-(--prt-page) lg:py-32'>
       <div className='prt-wrap grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:gap-20'>
         <div className='flex flex-col gap-6'>
           <h2 id='contact-title' className='prt-display text-[clamp(44px,6vw,88px)]'>

@@ -10,8 +10,8 @@ const ROWS = [
 
 export function ComparisonSection() {
   return (
-    <section aria-labelledby='compare-title' className='prt-wrap py-24 lg:py-32'>
-      <div className='grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-20'>
+    <section aria-labelledby='compare-title' className='prt-sheet bg-(--prt-page) py-24 lg:py-32'>
+      <div className='prt-wrap grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-20'>
         <div className='flex flex-col gap-5'>
           <h2 id='compare-title' className='prt-display text-[clamp(40px,5vw,72px)]'>
             Agency quality, without the layers.
