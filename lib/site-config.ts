@@ -181,7 +181,7 @@ export const site = {
       role: 'Volunteer UI/UX Design Instructor',
       org: 'Teach to Learn Club, Virinchi College',
       period: 'Sept 2023 – Mar 2026',
-      summary: 'Taught 20+ workshops on UI/UX and Figma, guiding students through user-centred design and design thinking.'
+      summary: 'Taught 20+ of my 30+ workshops here, on UI/UX and Figma, guiding students through user-centred design and design thinking.'
     },
     {
       kind: 'Award',
