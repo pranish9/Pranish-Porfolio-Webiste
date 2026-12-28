@@ -18,12 +18,16 @@ import { site, whatsappLink } from '@/lib/site-config'
 
 // "PRANISH" and "TULADHAR" are longer than the demo's "ELIAS" and "MONROE", so the giant name is set a size smaller
 const NAME_FIT_CSS = `
-.prt-hero .ea-name-first { font-size: 22cqw; }
-.prt-hero .ea-name-last { font-size: 18cqw; }
+.prt-hero .ea-name-first { font-size: 21.5cqw; }
+.prt-hero .ea-name-last { font-size: 17cqw; }
 
-/* Phones and tablets: the photo starts lower than the demo's 9cqw so the hair clears TULADHAR */
+/* Phones and tablets: the photo stands centred on a full-width panel, low enough that the hair clears TULADHAR */
 @media not all and (min-width: 1024px) and (min-aspect-ratio: 5/4) {
-  .prt-hero .ea-portrait { top: 15cqw; height: calc(100% - 15cqw); }
+  .prt-hero .ea-figure::after { width: 100%; }
+  .prt-hero .ea-portrait { --prt-top: 15cqw; top: var(--prt-top); left: 0; right: 0; margin-inline: auto; height: calc(100% - var(--prt-top)); }
+}
+@media (min-width: 640px) and (not ((min-width: 1024px) and (min-aspect-ratio: 5/4))) {
+  .prt-hero .ea-portrait { --prt-top: 18cqw; }
 }
 
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
