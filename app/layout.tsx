@@ -1,10 +1,13 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { site } from '@/lib/site-config'
 import './globals.css'
 
 export const metadata: Metadata = {
   // Share images need absolute URLs
-  metadataBase: new URL('https://pranishtuladhar.com.np'),
+  metadataBase: new URL(site.url),
+  // './' resolves to each page's own address, so the www copy counts as the same page
+  alternates: { canonical: './' },
   title: 'Pranish Raj Tuladhar | Websites, web apps and brands',
   description:
     'Independent designer and full-stack developer. Websites, web apps and brand design with a fixed quote and weekly progress updates.',

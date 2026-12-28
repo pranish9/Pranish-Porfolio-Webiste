@@ -6,10 +6,15 @@ import { ProjectCard } from '@/components/site/work-section'
 import { SiteFooter, FloatingWhatsApp } from '@/components/site/site-footer'
 import { HashScroll } from '@/components/site/hash-scroll'
 import { site } from '@/lib/site-config'
+import { metadata as root } from '../layout'
+
+const title = 'Work and experience | Pranish Raj Tuladhar'
+const description = 'Websites, web apps and full-stack projects by Pranish Raj Tuladhar, with work experience and CV.'
 
 export const metadata: Metadata = {
-  title: 'Work and experience | Pranish Raj Tuladhar',
-  description: 'Websites, web apps and full-stack projects by Pranish Raj Tuladhar, with work experience and CV.'
+  title,
+  description,
+  openGraph: { ...root.openGraph, title, description }
 }
 
 export default function WorkPage() {

@@ -47,6 +47,22 @@ const NAME_FIT_CSS = `
 }
 `
 
+// Tells search engines who the site is about
+const PROFILE_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: site.name,
+    url: site.url,
+    image: `${site.url}/pranish-cutout.webp`,
+    jobTitle: 'Full-stack developer and UI/UX designer',
+    email: site.email,
+    address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
+    sameAs: site.socials.map(social => social.href)
+  }
+}
+
 const SERVICES: NonNullable< EliasProps['books'] > = [
   {
     label: 'Service · most requested',
@@ -98,6 +114,7 @@ export default function Home() {
   return (
     <>
       <style>{NAME_FIT_CSS}</style>
+      <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(PROFILE_JSON_LD) }} />
       <Elias
         className='prt-hero'
         brand={{ name: 'Pranish', href: '#top' }}

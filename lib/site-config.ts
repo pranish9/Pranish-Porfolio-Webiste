@@ -5,6 +5,7 @@
 
 export const site = {
   name: 'Pranish Raj Tuladhar',
+  url: 'https://pranishtuladhar.com.np',
   email: 'pranishtuladhar9@gmail.com',
 
   // WhatsApp number in international format, digits only (country code first, no +, spaces or dashes).
@@ -123,12 +124,12 @@ export const site = {
       result: 'Real-time vital signs, location tracking and alerts for elderly people on ESP32 and Arduino Cloud. Runner-up at IS Hackathon 2024.',
       tech: ['C++', 'ESP32', 'Arduino Cloud'],
       repo: 'https://github.com/pranish9/Health-Guardian-IOT-ArdinoCloud',
-      image: '/care-sathi/device.png',
+      image: '/care-sathi/device.webp',
       video: 'https://www.youtube.com/shorts/1jBz9HdoDvo',
       gallery: [
-        { src: '/care-sathi/circuit.png', alt: 'Circuit: ESP32 with GPS, pulse-oximeter and temperature sensors' },
-        { src: '/care-sathi/app.png', alt: 'Live vitals on the phone app' },
-        { src: '/care-sathi/whatsapp-alert.png', alt: 'Abnormal health alert sent on WhatsApp' }
+        { src: '/care-sathi/circuit.webp', alt: 'Circuit: ESP32 with GPS, pulse-oximeter and temperature sensors' },
+        { src: '/care-sathi/app.webp', alt: 'Live vitals on the phone app' },
+        { src: '/care-sathi/whatsapp-alert.webp', alt: 'Abnormal health alert sent on WhatsApp' }
       ],
       cover: '#d3e6f1'
     },
@@ -224,16 +225,16 @@ export const site = {
 
   // Certificates on /work; images in /public/certificates
   certificates: [
-    { title: 'Winner, Pixel Purse', issuer: 'DesignXplore 2024, Herald College', date: 'Aug 2024', image: '/certificates/pixel-purse.png' },
-    { title: '2nd place, IS Hackathon 2024 (36 hours)', issuer: 'Information System Club, KUSOM', date: '2024', image: '/certificates/is-hackathon.png' },
-    { title: '2025 Aspire Leaders Program', issuer: 'Aspire Institute, founded at Harvard', date: 'Mar 2025', image: '/certificates/aspire-leaders.png' },
-    { title: 'Microsoft Learn Student Ambassador', issuer: 'Microsoft', date: '2025', image: '/certificates/mlsa.png' },
-    { title: 'AI Agents Hackathon', issuer: 'Microsoft', image: '/certificates/ai-agents-hackathon.png' },
-    { title: 'Principles of UX/UI Design', issuer: 'Meta, on Coursera', date: 'Mar 2024', image: '/certificates/meta-ux-ui.png' },
-    { title: 'Version Control', issuer: 'Meta, on Coursera', date: 'Nov 2023', image: '/certificates/meta-version-control.png' },
-    { title: 'API Fundamentals Student Expert', issuer: 'Postman', image: '/certificates/postman.png' },
-    { title: 'Geographic Information System (GIS)', issuer: 'Lalitpur Metropolitan City and Genesis Consultancy', date: 'Dec 2024 – Jan 2025', image: '/certificates/gis.png' },
-    { title: 'Karate, 1st Dan black belt', issuer: 'International Karatedo Tanaka-Shitoryu Shobukan', date: 'Aug 2018', image: '/certificates/karate.png' }
+    { title: 'Winner, Pixel Purse', issuer: 'DesignXplore 2024, Herald College', date: 'Aug 2024', image: '/certificates/pixel-purse.webp' },
+    { title: '2nd place, IS Hackathon 2024 (36 hours)', issuer: 'Information System Club, KUSOM', date: '2024', image: '/certificates/is-hackathon.webp' },
+    { title: '2025 Aspire Leaders Program', issuer: 'Aspire Institute, founded at Harvard', date: 'Mar 2025', image: '/certificates/aspire-leaders.webp' },
+    { title: 'Microsoft Learn Student Ambassador', issuer: 'Microsoft', date: '2025', image: '/certificates/mlsa.webp' },
+    { title: 'AI Agents Hackathon', issuer: 'Microsoft', image: '/certificates/ai-agents-hackathon.webp' },
+    { title: 'Principles of UX/UI Design', issuer: 'Meta, on Coursera', date: 'Mar 2024', image: '/certificates/meta-ux-ui.webp' },
+    { title: 'Version Control', issuer: 'Meta, on Coursera', date: 'Nov 2023', image: '/certificates/meta-version-control.webp' },
+    { title: 'API Fundamentals Student Expert', issuer: 'Postman', image: '/certificates/postman.webp' },
+    { title: 'Geographic Information System (GIS)', issuer: 'Lalitpur Metropolitan City and Genesis Consultancy', date: 'Dec 2024 – Jan 2025', image: '/certificates/gis.webp' },
+    { title: 'Karate, 1st Dan black belt', issuer: 'International Karatedo Tanaka-Shitoryu Shobukan', date: 'Aug 2018', image: '/certificates/karate.webp' }
   ] as { title: string; issuer: string; date?: string; image: string }[],
 
   // Downloadable CVs in /public. Remove an entry to hide its button.
